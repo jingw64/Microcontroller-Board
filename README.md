@@ -2,7 +2,9 @@
 
 ## Overview
 
-For this project, my goal is to learn how to design a microcontroller board. To do this, I will be splitting it up into three parts:
+For this project, my goal is to learn how to design a microcontroller board. To do this, I will be using an existing dev board as a base and adding a few customizations to it. This way, I can balance between designing something for myself and ensuring that the final product actually works.
+
+I will be splitting the project up into three parts:
 
 1. Clone an already existing microcontroller
    - This is so that I can ease into understanding how it works and what goes into the design of one, in addition to gaining familiarity with tools and terms
