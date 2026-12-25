@@ -145,9 +145,7 @@ After a lot of googling I've figured out that, for the STM32F401, if you're pure
 
 Project had to be put on hold because of a rough semester (thank you ECE385). Returning to this now, I feel like I've forgotten a lot of things, so I need to take some time to give myself a refresher and maybe rethink the direction I want to take with this project.
 
-Admittedly, right now it feels really hard to pick this back up again. This preceding semester really burned me out and I've spent the last week or so trying to correct my diabolical sleep schedule with no luck. I'll be going on vacation with my family for maybe about five days soon (like tomorrow) as well, so I'll be losing out on more time when it comes to working on this. Hopefully I'll at least have the time to think about things and do more research though.
-
-At the very least, I did get that A+ in 385. ECE210 suffered quite a bit though, which I'm really sad about.
+For today, I'll just review what I have so far and do a little more research into what comes after USB integration.
 
 ### Up Next {#6}
 
