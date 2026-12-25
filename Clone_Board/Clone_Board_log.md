@@ -109,7 +109,7 @@ Data sheet reading is pain
 
 - Fixed Boot0 and NRST pin protection wiring
 - Added USB receptacle and wired a couple pins
-- Figured out how to wire up USB receptacle if you board is meant to be bus powered
+- Figured out how to wire up USB receptacle if the board is meant to be bus powered
 - Found a big zip file of type C USB data sheets... not sure what to do with them so will upload them into the repo for now
 
 ### Thoughts {#5}
@@ -122,7 +122,7 @@ After a lot of googling I've figured out that, for the STM32F401, if you're pure
 
 ### Up Next {#5}
 
-- [ ] Look deeper into how VBUS on the chip works and how to make it so board can be powered off USB and dedicated power pin
+- [x] Look deeper into how VBUS on the chip works and how to make it so board can be powered off USB and dedicated power pin
 - [ ] Add LDO
 - [ ] Add indicator LEDs
 - [ ] Add crystal oscillators
@@ -131,8 +131,14 @@ After a lot of googling I've figured out that, for the STM32F401, if you're pure
 
 ### Tasks Accomplished {#6}
 
-- Nothing lmao
+- Basically nothing from August lmao
 - Updated main readme to more accurately reflect what I want to do for the project
+- Updated dictionary
+- Added a few more helpful documents
+- Decided that the board will only be bus powered; maybe I'll make the necessary adjustments for self powered features later down the line
+- Created a BOM to keep track of components
+- Revised some parts of pin protection and power schemes
+- Added ESD protection chip to schematic for USB receptacle
 
 ### Thoughts {#6}
 
@@ -144,4 +150,8 @@ At the very least, I did get that A+ in 385. ECE210 suffered quite a bit though,
 
 ### Up Next {#6}
 
-- [ ] Get that noggin working ig :sob:
+- [ ] Add LDO
+  - [ ] Decide on what LDO to use first lol
+- [ ] Add crystal oscillator for USB synchronization
+- [ ] Figure out the specifics of DFU mode and how to enter it using NRST and Boot0
+- [ ] Look into ST-Link implementation for debugging safety net
