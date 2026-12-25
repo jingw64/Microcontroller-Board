@@ -2,6 +2,9 @@
 
 I will record what I do for this specific project, the date, and any thoughts I have here. Anything that I do/learn that I think deserves to be highlighted will have a link to that specific section.
 
+Started on schematic - [08.15.2026](#08152026)
+Return from hiatus - [12.24.2026](#12242026)
+
 ## 08.08.2026
 
 ### Tasks Accomplished
@@ -123,4 +126,22 @@ After a lot of googling I've figured out that, for the STM32F401, if you're pure
 - [ ] Add LDO
 - [ ] Add indicator LEDs
 - [ ] Add crystal oscillators
-  
+
+## 12.24.2026
+
+### Tasks Accomplished {#6}
+
+- Nothing lmao
+- Updated main readme to more accurately reflect what I want to do for the project
+
+### Thoughts {#6}
+
+Project had to be put on hold because of a rough semester (thank you ECE385). Returning to this now, I feel like I've forgotten a lot of things, so I need to take some time to give myself a refresher and maybe rethink the direction I want to take with this project.
+
+Admittedly, right now it feels really hard to pick this back up again. This preceding semester really burned me out and I've spent the last week or so trying to correct my diabolical sleep schedule with no luck. I'll be going on vacation with my family for maybe about five days soon (like tomorrow) as well, so I'll be losing out on more time when it comes to working on this. Hopefully I'll at least have the time to think about things and do more research though.
+
+At the very least, I did get that A+ in 385. ECE210 suffered quite a bit though, which I'm really sad about.
+
+### Up Next {#6}
+
+- [ ] Get that noggin working ig :sob:
