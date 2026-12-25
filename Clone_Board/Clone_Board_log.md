@@ -3,6 +3,7 @@
 I will record what I do for this specific project, the date, and any thoughts I have here. Anything that I do/learn that I think deserves to be highlighted will have a link to that specific section.
 
 Started on schematic - [08.15.2026](#08152026)
+
 Return from hiatus - [12.24.2026](#12242026)
 
 ## 08.08.2026
