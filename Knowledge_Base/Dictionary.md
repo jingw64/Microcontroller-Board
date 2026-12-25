@@ -12,7 +12,7 @@ This is where I write down all the new terms and acronyms I come cross. Not orga
 : A hardware debugger from the same company that produces the STM32 chips. Allows you transfer compiled code directly to the flash memory. Comes either as a dongle or built directly onto the board.
 
 **Bare metal (ex. bare metal programming)**
-: definition
+: In the context of MCUs, bare metal programming refers to either directly modifying the registers or writing code without OS/RTOS abstraction. In other words, you're modifying the hardware directly, which means you'll need to have a good understanding of the hardware you're working with.
 
 **SWD**
 : Serial Wire Debug; 2-pin interface used to program and debug ARM microcontrollers, so flashing firmware, reading/writing memory, etc.
