@@ -1,8 +1,14 @@
 # Overview
 
-## Progress Log
+## Relevant Internal Links
 
 For a deeper look at the process of my undertaking on this project, take a look at the [progress log](./Clone_Board_log.md).
+
+[Data sheets and schematics](./Datasheets_n_Schematics/) are included in this directory.
+
+If you're interested in what components I used, take a look at the [BOM](./BOM.md).
+
+Things that I learn about will be recorded in [findings](../Knowledge_Base/Findings.md).
 
 ## The Microcontroller
 
