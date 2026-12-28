@@ -11,6 +11,7 @@ Table of Contents:
     - [Transistors](#transistors)
   - [Peripherals](#peripherals)
     - [USB Integration](#usb-integration)
+  - [Git](#git)
 - [Best Practices](#best-practices)
   - [Schematic Capture](#schematic-capture)
   - [Component Selection](#component-selection)
@@ -50,6 +51,8 @@ For active low components, you want to use a pull *up* resistor, and for active 
 ## Peripherals
 
 ### USB Integration
+
+## Git
 
 # Best Practices
 
