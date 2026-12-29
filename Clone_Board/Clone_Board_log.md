@@ -154,3 +154,21 @@ For today, I'll just review what I have so far and do a little more research int
 - [ ] Add crystal oscillator for USB synchronization
 - [ ] Figure out the specifics of DFU mode and how to enter it using NRST and Boot0
 - [ ] Look into ST-Link implementation for debugging safety net
+
+## 12.29.2026
+
+### Tasks Accomplished {#7}
+
+- Made a document containing knowledge that I've learned so I can reinforce it
+- Looked a little into LDO selection
+
+### Thoughts {#7}
+
+On vacation with mi familia rn so I can't really do much. I feel like I'm doing a whole bunch of nothing because I've only been fiddling with documentation but hopefully when I get back home it'll make things a little easier... idk
+
+### Up Next {#7}
+
+- [ ] Continue going through the [LDO selection page](https://www.pcbway.com/blog/PCB_Design_Tutorial/How_to_choose_the_best_LDO_for_your_projects_.html)
+- [ ] Pick an LDO
+- [ ] Add LDO
+- [ ] All other tasks listed from 12.24.2026 entry
