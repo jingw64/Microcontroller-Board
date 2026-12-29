@@ -11,6 +11,7 @@ Table of Contents:
       - [Zener](#zener)
       - [Schottky](#schottky)
     - [Transistors](#transistors)
+    - [LDOs](#ldos)
   - [Peripherals](#peripherals)
     - [USB Integration](#usb-integration)
   - [Git](#git)
@@ -50,7 +51,7 @@ Also note that the resistor is there to protect against shorts when the switch c
 
 When reading the datasheet of a chip, or any complex component, you'll notice that the power schemes will always have a bunch of capacitors, with values varying between 100nF and 4.7uF. 
 
-Smthn smthn decoupling caps, acting as charge reservoir for whatever chip is connecting to bc of trace inductance, purpose as a filter, noise reduction, decoupling vs non decoupling cap
+Smthn smthn decoupling caps, acting as charge reservoir for whatever chip is connecting to bc of trace inductance (chip makes sharp current increase and inductance resists that so voltage getting to ckt drops and that's bad), purpose as a filter, noise reduction, decoupling vs non decoupling cap
 
 ### Diodes
 
@@ -59,6 +60,10 @@ Smthn smthn decoupling caps, acting as charge reservoir for whatever chip is con
 #### Schottky
 
 ### Transistors
+
+### LDOs
+
+Stuff about PSRR, how it compares to a buck converter, power dissipation & temperature considerations, dropout voltage, quiescent current
 
 ## Peripherals
 
