@@ -1,4 +1,6 @@
-The purpose of this file is to record all the information that I think is important as I work on the project, such as knowing where to find information in a data sheet, best practices, some technical knowledge on parts of circuits, etc.
+The purpose of this file is to record all the information that I think is important as I work on the project, such as knowing where to find information in a data sheet, best practices, some technical knowledge on parts of circuits, etc. 
+
+Additionally, I think writing all of this down is helpful for me to practice explaining concepts for reinforcement, hopefully allowing me to be able to compartmentalize information and learn better.
 
 Table of Contents:
 - [Technical Info](#technical-info)
@@ -28,7 +30,7 @@ Table of Contents:
 
 ### Pull Up/Down Resistors
 
-This was actually learned in ECE385 instead of the project, but the purpose of these is to hold a pin in a default state. A connection is made to Vdd/GND via a switch/push button to turn the pin on.
+This was actually learned in ECE385 instead of the project, but I figured I should include this here since I've mentioned it in other parts of the repo. The purpose of these is to hold a pin in a default state. A connection is made to Vdd/GND via a switch/push button to turn the pin on.
 
 Active low = a pin is activated when it receives a low signal (typically GND)
 
@@ -36,9 +38,19 @@ Active high = a pin is activated when it receives a high signal (typically whate
 
 For active low components, you want to use a pull *up* resistor, and for active high components you want a pull *down*. 
 
-*Note for self: add some imgs to show what these look like & explain*
+For some examples of what they look like,
+
+![Example of pull up and pull down resistors, showing each circuit with an open and closed switch + voltage calculations](https://cdn.discordapp.com/attachments/811740146097324063/1587342902496067664/image.png?ex=6b3497c7&is=6b334647&hm=bbcd4a519132ae1c267b35871ff3c93a3e6d913f8f2031396a770b3b725d8f3c)
+
+Here, you can see that pull up resistors provide the circuit with a non-zero input, but as soon as the switch closes the voltage at the node becomes zero. This makes it necessary for an active low circuit, The opposite can be seen with the pull down resistor. 
+
+Also note that the resistor is there to protect against shorts when the switch closes.
 
 ### Capacitors
+
+When reading the datasheet of a chip, or any complex component, you'll notice that the power schemes will always have a bunch of capacitors, with values varying between 100nF and 4.7uF. 
+
+Smthn smthn decoupling caps, acting as charge reservoir for whatever chip is connecting to bc of trace inductance, purpose as a filter, noise reduction, decoupling vs non decoupling cap
 
 ### Diodes
 
