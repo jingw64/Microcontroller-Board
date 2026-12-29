@@ -65,6 +65,8 @@ Smthn smthn decoupling caps, acting as charge reservoir for whatever chip is con
 
 Stuff about PSRR, how it compares to a buck converter, power dissipation & temperature considerations, dropout voltage, quiescent current
 
+skibidi
+
 ## Peripherals
 
 ### USB Integration
