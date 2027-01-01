@@ -149,8 +149,8 @@ For today, I'll just review what I have so far and do a little more research int
 
 ### Up Next {#6}
 
-- [ ] Add LDO
-  - [ ] Decide on what LDO to use first lol
+- [x] Add LDO
+  - [x] Decide on what LDO to use first lol
 - [ ] Add crystal oscillator for USB synchronization
 - [ ] Figure out the specifics of DFU mode and how to enter it using NRST and Boot0
 - [ ] Look into ST-Link implementation for debugging safety net
@@ -168,7 +168,30 @@ On vacation with mi familia rn so I can't really do much. I feel like I'm doing 
 
 ### Up Next {#7}
 
-- [ ] Continue going through the [LDO selection page](https://www.pcbway.com/blog/PCB_Design_Tutorial/How_to_choose_the_best_LDO_for_your_projects_.html)
-- [ ] Pick an LDO
-- [ ] Add LDO
+- [x] Continue going through the [LDO selection page](https://www.pcbway.com/blog/PCB_Design_Tutorial/How_to_choose_the_best_LDO_for_your_projects_.html)
+- [x] Pick an LDO
+- [x] Add LDO
 - [ ] All other tasks listed from 12.24.2026 entry
+
+## 12.31.2026
+
+### Tasks Accomplished {#8}
+
+- Added LDO
+- Added ESD protection for USB
+- Added a pull down resistor to BOOT1 pin (but it's not called BOOT1? Idk we'll figure it out)
+- Added connector pin headers
+- Added another ESD protection component for VBUS
+- Started looking at crystal oscillators ig </3
+
+### Thoughts {#8}
+
+For some reason USB integration (I'm including adding an LDO as part of this) keeps coming back to make me confused, but I think I've got it for now. Whatever changes that need to be made will be made later down the line because progress has been so unbelievably slow it's starting to make me frustrated :sob:
+
+I've spent maybe about three and a half hours on this today, and the majority of it was trying to figure out how to implement the crystal oscillators. It's so confusing because there are so many documents I have to jump between, and there's also a lot of acronyms and buzzwords. I genuinely started getting mad at this so I"m hopping off this on new year's day 1:30am.
+
+### Up Next {#8}
+
+- [ ] Add LSE and HSE oscillators
+- [ ] Look into adding SWD/ST-link
+- [ ] Start thinking about which peripherals to utilize
