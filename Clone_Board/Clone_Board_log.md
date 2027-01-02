@@ -192,6 +192,22 @@ I've spent maybe about three and a half hours on this today, and the majority of
 
 ### Up Next {#8}
 
-- [ ] Add LSE and HSE oscillators
+- [x] Add LSE and HSE oscillators
 - [ ] Look into adding SWD/ST-link
 - [ ] Start thinking about which peripherals to utilize
+
+## 01.01.2027
+
+## Tasks Accomplished {#9}
+
+- Added LSE and HSE oscillators
+
+## Thoughts {#9}
+
+I finally got the crystal oscillators figured out but at the cost of my time... (I've had KiCad open for 6 hours)
+
+## Up Next {#9}
+
+- [ ] Do more research into what peripherals are available
+- [ ] Start adding a SWD interface
+- [ ] Find a reason to keep going

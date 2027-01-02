@@ -10,6 +10,245 @@
 		(company "Me")
 	)
 	(lib_symbols
+		(symbol "ABS07-LR-32.768KHZ-6-T:ABS07-LR-32.768KHZ-6-T"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at -5.0913 6.1095 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "ABS07-LR-32.768KHZ-6-T"
+				(at -5.0884 -7.6326 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "ABS07-LR-32.768KHZ-6-T:XTAL320X150X90"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ABS07-LR-32768KHZ-6-T_Abracon.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "32.768 kHz ±20ppm Crystal 6pF 50 kOhms 2-SMD, No Lead"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ABS07-LR-32768KHZ-6-T_Abracon.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "Abracon"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "ABS07-LR-32.768KHZ-6-T"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "SMD-2 Abracon"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/ABS07-LR-32.768KHZ-6-T/Abracon/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "ABS07-LR-32.768KHZ-6-T_0_0"
+				(polyline
+					(pts
+						(xy -5.08 5.08) (xy -5.08 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 5.08) (xy 2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 -5.08) (xy -2.54 5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 5.08) (xy 2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -5.08) (xy -2.54 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 5.08) (xy 5.08 -5.08)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -10.16 0 0)
+					(length 5.08)
+					(name "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 10.16 0 180)
+					(length 5.08)
+					(name "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
@@ -4226,6 +4465,366 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "X322516MLB4SI:X322516MLB4SI"
+			(pin_names
+				(offset 1.016)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Y"
+				(at -5.08 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Value" "X322516MLB4SI"
+				(at -5.08 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left bottom)
+				)
+			)
+			(property "Footprint" "X322516MLB4SI:OSC_X322516MLB4SI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets1149-1811141821_Yangxing-Tech-X322516MLB4SI_C13738%5B1%5D.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Description" "YSX321SL External dimensions: 3.2 x 2.5 x 0.8 mm.\r\nFrequency range: 11.0592MHz ~54MHz"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets1149-1811141821_Yangxing-Tech-X322516MLB4SI_C13738%5B1%5D.pdf"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MANUFACTURER" "YXC"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MAXIMUM_PACKAGE_HEIGHT" "0.8 mm"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "MPN" "X322516MLB4SI"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "Package" "Package"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "SOURCE_URL" "https://www.snapeda.com/parts/X322516MLB4SI/YXC/view-part/"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(property "STANDARD" "Manufacturer Recommendations"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify bottom)
+				)
+			)
+			(symbol "X322516MLB4SI_0_0"
+				(polyline
+					(pts
+						(xy -3.175 -2.54) (xy -3.175 -3.175)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.175 -3.175) (xy 0 -3.175)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.3368 2.54) (xy -2.3368 -2.54)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 2.54) (xy -1.397 -2.54)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.397 2.54) (xy 1.397 2.54)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -3.175) (xy 3.175 -3.175)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -5.08) (xy 0 -3.175)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.397 2.54) (xy 1.397 -2.54)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.397 -2.54) (xy -1.397 -2.54)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.3368 2.54) (xy 2.3368 -2.54)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.175 -3.175) (xy 3.175 -2.54)
+					)
+					(stroke
+						(width 0.4064)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(hide yes)
+					(name ""
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.016 1.016)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -4388,6 +4987,26 @@
 		)
 		(uuid "2c964f61-f986-46fa-9505-35f81d0f1543")
 	)
+	(text "Note: change button footprint"
+		(exclude_from_sim no)
+		(at 34.544 195.326 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "2e05f452-6b49-4adf-985d-cc4d7425db5c")
+	)
+	(text "LSE"
+		(exclude_from_sim no)
+		(at 348.996 24.892 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3630d5fb-feb4-4797-a933-9c28e20e18c9")
+	)
 	(text "Boot0 and NRST Pin Protection/Setup\n"
 		(exclude_from_sim no)
 		(at 40.132 168.148 0)
@@ -4397,6 +5016,16 @@
 			)
 		)
 		(uuid "3a68108b-5de3-4f35-924c-bfb896b2c4b6")
+	)
+	(text "C_s assumed to be 3pF in calculations"
+		(exclude_from_sim no)
+		(at 398.526 15.494 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "3eb18376-05a5-4d8c-a211-4dfea59ba9fc")
 	)
 	(text "Chip Power Scheme"
 		(exclude_from_sim no)
@@ -4417,6 +5046,16 @@
 			)
 		)
 		(uuid "b0027008-8868-4232-a85c-ed3bb224f93a")
+	)
+	(text "HSE"
+		(exclude_from_sim no)
+		(at 349.25 61.722 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "b72f492c-95ca-4d24-ac0a-5af24f7a0b35")
 	)
 	(text "Place ESD protection as close to receptacle \nas possible on board.\nAvoid running traces below the chip."
 		(exclude_from_sim no)
@@ -4460,6 +5099,17 @@
 		)
 		(uuid "cefd75e6-8c71-45ff-949a-e90e144de991")
 	)
+	(text "External resistor not needed since the DL \nwon't be exceeded"
+		(exclude_from_sim no)
+		(at 377.444 81.28 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd441ea7-530d-465e-9992-5a3cf4a2bfbb")
+	)
 	(text_box ""
 		(exclude_from_sim no)
 		(at 167.64 12.7 0)
@@ -4481,6 +5131,12 @@
 		(uuid "5551e4e1-9ecb-4ece-b391-71f6abaa49be")
 	)
 	(junction
+		(at 381 74.93)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08cf8227-d550-4727-8845-cb2f64f09bce")
+	)
+	(junction
 		(at 35.56 185.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4491,6 +5147,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1c6cc0c0-6688-4e0b-88c0-fd88aa2c57c3")
+	)
+	(junction
+		(at 205.74 33.02)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23a722b9-b200-40fb-86f5-a6878c77ce4c")
 	)
 	(junction
 		(at 210.82 33.02)
@@ -4547,6 +5209,12 @@
 		(uuid "509311a2-8cca-4b3c-b20c-de1a9dd7d813")
 	)
 	(junction
+		(at 381 64.77)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "5137d2fa-0977-4899-9578-a44246755ee2")
+	)
+	(junction
 		(at 45.72 146.05)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4565,6 +5233,12 @@
 		(uuid "73fa29a1-b3e0-4967-95c5-9ba5d5652684")
 	)
 	(junction
+		(at 356.87 69.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "769bead5-8767-42f0-b098-7f1e3aa9c89f")
+	)
+	(junction
 		(at 53.34 153.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4581,6 +5255,18 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "993dd68d-ed26-4149-b522-66aaa8557010")
+	)
+	(junction
+		(at 381 46.99)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9daac7d8-3f7b-4198-801d-9a717cb64039")
+	)
+	(junction
+		(at 356.87 35.56)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "accbe429-cdf8-47df-8cd4-34c302d4935c")
 	)
 	(junction
 		(at 257.81 33.02)
@@ -4625,12 +5311,6 @@
 		(uuid "c161996f-d7ed-4391-94dd-c8ba98bf20db")
 	)
 	(junction
-		(at 205.74 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c3e10f39-3abe-4f97-a9bc-9fd4113d2e79")
-	)
-	(junction
 		(at 54.61 24.13)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4665,6 +5345,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "efe62971-d11a-4edd-8d5c-19c1fcca66f6")
+	)
+	(junction
+		(at 381 26.67)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fdd8e8b8-305f-4d32-a64f-de4cb9cd31ec")
 	)
 	(no_connect
 		(at 203.2 63.5)
@@ -4703,6 +5389,16 @@
 			(type default)
 		)
 		(uuid "078c0602-45b0-4ec5-a27d-41fee1e50fe1")
+	)
+	(wire
+		(pts
+			(xy 351.79 38.1) (xy 351.79 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0889de2f-6ef6-465d-bf2d-6017ae5ec340")
 	)
 	(wire
 		(pts
@@ -4766,6 +5462,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 50.8) (xy 34.29 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1a89f995-7c97-4ea2-b73b-09c5b326cf6f")
+	)
+	(wire
+		(pts
 			(xy 212.09 33.02) (xy 210.82 33.02)
 		)
 		(stroke
@@ -4796,13 +5502,23 @@
 	)
 	(wire
 		(pts
-			(xy 205.74 33.02) (xy 210.82 33.02)
+			(xy 203.2 33.02) (xy 205.74 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "20268cf4-bc4c-48fa-9f03-4e41541f747c")
+	)
+	(wire
+		(pts
+			(xy 364.49 74.93) (xy 381 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "29bcbc59-cee8-446d-a0d1-59969a1e5b78")
 	)
 	(wire
 		(pts
@@ -4856,6 +5572,16 @@
 	)
 	(wire
 		(pts
+			(xy 356.87 26.67) (xy 356.87 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3a870086-4f7b-45a2-9e12-f1df79082089")
+	)
+	(wire
+		(pts
 			(xy 217.17 50.8) (xy 234.95 50.8)
 		)
 		(stroke
@@ -4866,6 +5592,16 @@
 	)
 	(wire
 		(pts
+			(xy 205.74 33.02) (xy 210.82 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ed3733-d8ac-4205-8ada-1fd0a378f930")
+	)
+	(wire
+		(pts
 			(xy 46.99 24.13) (xy 49.53 24.13)
 		)
 		(stroke
@@ -4873,6 +5609,26 @@
 			(type default)
 		)
 		(uuid "45ae96e3-0917-47dc-bb4b-e94e01194f9d")
+	)
+	(wire
+		(pts
+			(xy 22.86 60.96) (xy 34.29 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49acf68b-9579-4744-a0b8-674b01db3837")
+	)
+	(wire
+		(pts
+			(xy 364.49 64.77) (xy 381 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f757651-3998-431d-823b-bfdd9e8ff566")
 	)
 	(wire
 		(pts
@@ -4903,6 +5659,16 @@
 			(type default)
 		)
 		(uuid "617aa8a9-503f-4f54-9746-93e80fa60191")
+	)
+	(wire
+		(pts
+			(xy 25.4 53.34) (xy 34.29 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "698f7c12-3a7f-428f-9d3c-3ae1ef7c5015")
 	)
 	(wire
 		(pts
@@ -4986,6 +5752,16 @@
 	)
 	(wire
 		(pts
+			(xy 381 46.99) (xy 400.05 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f1744b4-6f73-49ca-9259-90c0936d537b")
+	)
+	(wire
+		(pts
 			(xy 52.07 119.38) (xy 49.53 119.38)
 		)
 		(stroke
@@ -4996,6 +5772,16 @@
 	)
 	(wire
 		(pts
+			(xy 373.38 69.85) (xy 372.11 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "828c267a-7c8d-4970-8db4-8baa29e59b60")
+	)
+	(wire
+		(pts
 			(xy 74.93 152.4) (xy 80.01 152.4)
 		)
 		(stroke
@@ -5003,6 +5789,16 @@
 			(type default)
 		)
 		(uuid "8411354d-d6dd-4c9d-8e05-81fd5f8a5eb1")
+	)
+	(wire
+		(pts
+			(xy 381 74.93) (xy 400.05 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84d62447-d38d-43c2-bc37-f684fa696a2e")
 	)
 	(wire
 		(pts
@@ -5093,6 +5889,16 @@
 			(type default)
 		)
 		(uuid "9dcc51a2-5425-469e-88cb-38ce89f3ebe6")
+	)
+	(wire
+		(pts
+			(xy 372.11 69.85) (xy 372.11 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a13e98a1-98b2-4737-9bfd-5194e140f9bc")
 	)
 	(wire
 		(pts
@@ -5216,6 +6022,16 @@
 	)
 	(wire
 		(pts
+			(xy 356.87 69.85) (xy 356.87 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b9e03fff-1798-4fd3-ab5f-acb66d7a8e6d")
+	)
+	(wire
+		(pts
 			(xy 16.51 153.67) (xy 22.86 153.67)
 		)
 		(stroke
@@ -5246,13 +6062,13 @@
 	)
 	(wire
 		(pts
-			(xy 203.2 33.02) (xy 205.74 33.02)
+			(xy 364.49 46.99) (xy 381 46.99)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c1134dce-e92c-4a31-b4ce-b7f6ca58712f")
+		(uuid "bf8f938d-bd0e-4596-8ebb-35217d60277c")
 	)
 	(wire
 		(pts
@@ -5296,6 +6112,16 @@
 	)
 	(wire
 		(pts
+			(xy 22.86 63.5) (xy 34.29 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3b3a482-233b-4027-9551-85f19ea98054")
+	)
+	(wire
+		(pts
 			(xy 205.74 22.86) (xy 205.74 21.59)
 		)
 		(stroke
@@ -5303,6 +6129,16 @@
 			(type default)
 		)
 		(uuid "c971a7a9-abc5-41bb-8b3b-805618f94020")
+	)
+	(wire
+		(pts
+			(xy 351.79 35.56) (xy 356.87 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb4cd1c8-a2b3-47f7-ac3a-cf136060a5b3")
 	)
 	(wire
 		(pts
@@ -5406,6 +6242,16 @@
 	)
 	(wire
 		(pts
+			(xy 353.06 71.12) (xy 353.06 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e163d43e-6f79-4659-94f0-1a3447ae319b")
+	)
+	(wire
+		(pts
 			(xy 22.86 153.67) (xy 30.48 153.67)
 		)
 		(stroke
@@ -5466,6 +6312,16 @@
 	)
 	(wire
 		(pts
+			(xy 364.49 26.67) (xy 381 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ec5f539d-a46f-461d-870b-ed00c1532513")
+	)
+	(wire
+		(pts
 			(xy 46.99 27.94) (xy 46.99 24.13)
 		)
 		(stroke
@@ -5473,6 +6329,36 @@
 			(type default)
 		)
 		(uuid "ef635d1f-2a4d-4ff8-9d7f-f40d1bb01455")
+	)
+	(wire
+		(pts
+			(xy 381 64.77) (xy 400.05 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f045fa3c-3e64-4dce-85f0-76e26dc59634")
+	)
+	(wire
+		(pts
+			(xy 356.87 64.77) (xy 356.87 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0ae0afe-ff1d-4a7d-b728-b8bc0149dc74")
+	)
+	(wire
+		(pts
+			(xy 353.06 69.85) (xy 356.87 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2fcd0df-2269-45df-a1b8-1374809246b7")
 	)
 	(wire
 		(pts
@@ -5486,6 +6372,26 @@
 	)
 	(wire
 		(pts
+			(xy 356.87 35.56) (xy 356.87 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f484c190-3188-406a-b99b-e0d72ccf5a3d")
+	)
+	(wire
+		(pts
+			(xy 381 26.67) (xy 400.05 26.67)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f4f88937-ae63-4c35-9b59-3518e5953836")
+	)
+	(wire
+		(pts
 			(xy 64.77 63.5) (xy 73.66 63.5)
 		)
 		(stroke
@@ -5493,6 +6399,26 @@
 			(type default)
 		)
 		(uuid "f5853dd8-72f5-43f3-828e-aad14e7071d6")
+	)
+	(label "OSC_IN"
+		(at 25.4 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "00430bc9-afe3-49a0-b2c8-54fb14dced3e")
+	)
+	(label "OSC32_IN"
+		(at 22.86 60.96 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "055690cc-ebf7-48ef-a40e-b348c5e07b31")
 	)
 	(label "VBUS"
 		(at 214.63 33.02 0)
@@ -5513,6 +6439,36 @@
 			(justify right bottom)
 		)
 		(uuid "4a603ef2-a5ea-434c-aede-b578e774aecf")
+	)
+	(label "OSC_OUT"
+		(at 25.4 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5680e030-d679-4773-91bd-72a16a79a5c6")
+	)
+	(label "OSC_IN"
+		(at 400.05 64.77 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6087065f-d20e-4065-b449-97801394738f")
+	)
+	(label "OSC32_OUT"
+		(at 22.86 63.5 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "66ef7df6-5546-432f-9206-560f73412cd6")
 	)
 	(label "Boot0"
 		(at 27.94 40.64 0)
@@ -5564,6 +6520,16 @@
 		)
 		(uuid "866aa504-647a-453b-a9ca-5000a4633079")
 	)
+	(label "OSC_OUT"
+		(at 400.05 74.93 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "91e69f8d-e82d-48e4-938c-6f5fd3315bd3")
+	)
 	(label "VREF+"
 		(at 27.94 45.72 0)
 		(effects
@@ -5603,6 +6569,26 @@
 			(justify right bottom)
 		)
 		(uuid "a31b3984-2980-4fef-b71b-18baaff2d909")
+	)
+	(label "OSC32_OUT"
+		(at 400.05 46.99 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a572f4da-a77d-496a-8e98-041789a09bd3")
+	)
+	(label "OSC32_IN"
+		(at 400.05 26.67 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "aa5b59be-e10b-443b-b350-51457e544b8c")
 	)
 	(label "VDD"
 		(at 54.61 181.61 0)
@@ -6494,9 +7480,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2c39ab4a-1321-48f8-ba1e-07869b803877")
+		(uuid "24128f78-91d0-42a3-bafa-874acbc14b4f")
 		(property "Reference" "D2"
-			(at 203.454 23.368 90)
+			(at 203.708 24.384 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6507,7 +7493,7 @@
 			)
 		)
 		(property "Value" "ESDA7P60-1U1M"
-			(at 203.454 20.828 90)
+			(at 203.708 21.844 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6517,7 +7503,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Parts_Library:TVS_ESDA7P60-1U1M"
+		(property "Footprint" "ESDA7P60-1U1M:TVS_ESDA7P60-1U1M"
 			(at 205.74 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -6650,15 +7636,238 @@
 			)
 		)
 		(pin "1"
-			(uuid "a2cad1fb-0049-49b8-9932-082f8f027d1f")
+			(uuid "22422cfa-9d17-400d-bd74-2b3bb7f31624")
 		)
 		(pin "2"
-			(uuid "af6bbf20-73d2-437e-9620-0f091ad9908b")
+			(uuid "cb70018e-7a51-4c49-9119-bea7877809d3")
 		)
 		(instances
 			(project "Clone Board"
 				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
 					(reference "D2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 351.79 38.1 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "289ce86e-3171-4ad1-9176-3c855f8fad61")
+		(property "Reference" "#PWR019"
+			(at 351.79 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 351.79 43.18 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 351.79 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 351.79 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 351.79 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "328d9280-e54e-42bd-8d61-e600c6c24a2c")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "#PWR019")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "ABS07-LR-32.768KHZ-6-T:ABS07-LR-32.768KHZ-6-T")
+		(at 381 36.83 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2f8138f5-5b05-4fc2-9460-56717bfb278b")
+		(property "Reference" "Y1"
+			(at 387.35 35.5599 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "ABS07-LR-32.768KHZ-6-T"
+			(at 387.35 38.0999 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Parts_Library:XTAL320X150X90"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://s3.amazonaws.com/snapeda/datasheet/ABS07-LR-32768KHZ-6-T_Abracon.pdf"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "32.768 kHz ±20ppm Crystal 6pF 50 kOhms 2-SMD, No Lead"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://s3.amazonaws.com/snapeda/datasheet/ABS07-LR-32768KHZ-6-T_Abracon.pdf"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "Abracon"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "ABS07-LR-32.768KHZ-6-T"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "SMD-2 Abracon"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/ABS07-LR-32.768KHZ-6-T/Abracon/view-part/"
+			(at 381 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "1"
+			(uuid "26dbf76f-0f39-4088-84e6-df17edc0c009")
+		)
+		(pin "2"
+			(uuid "21864b3a-ef49-4d69-be11-33a4c6d10a34")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "Y1")
 					(unit 1)
 				)
 			)
@@ -7219,6 +8428,86 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:C")
+		(at 360.68 46.99 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "42444bbc-2fb8-43f5-95e3-a39f3f5be29e")
+		(property "Reference" "C16"
+			(at 360.68 39.37 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.8pF"
+			(at 360.68 41.91 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 364.49 46.0248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 360.68 46.99 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "9a5f3201-01ff-429c-86fc-db58a4611634")
+		)
+		(pin "1"
+			(uuid "5a9297b8-51c0-4d9e-9e8c-b3f144a10e94")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "C16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Power_Protection:USBLC6-2SC6")
 		(at 212.09 48.26 0)
 		(unit 1)
@@ -7658,6 +8947,86 @@
 	)
 	(symbol
 		(lib_id "Device:C")
+		(at 360.68 64.77 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "534a89d7-f5a7-4948-972c-4ae0b7f8462b")
+		(property "Reference" "C17"
+			(at 360.68 57.15 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12pF"
+			(at 360.68 59.69 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 364.49 63.8048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 360.68 64.77 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "72075770-39eb-417c-95f8-0d2322b11f43")
+		)
+		(pin "1"
+			(uuid "bf2331f7-b8e3-4434-9eaa-567d933bae09")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "C17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
 		(at 288.29 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -7814,6 +9183,86 @@
 			(project "Clone Board"
 				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
 					(reference "C13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 360.68 26.67 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "66db3001-9d97-430b-80ec-7f1ac7fab12a")
+		(property "Reference" "C15"
+			(at 360.68 19.05 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "6.8pF"
+			(at 360.68 21.59 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 364.49 25.7048 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 360.68 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "b35c9066-edca-4150-814f-6bd3e83b763b")
+		)
+		(pin "1"
+			(uuid "91eca696-7a6c-4817-b7b5-5ea45ab647b8")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "C15")
 					(unit 1)
 				)
 			)
@@ -8136,6 +9585,181 @@
 		)
 	)
 	(symbol
+		(lib_id "X322516MLB4SI:X322516MLB4SI")
+		(at 381 69.85 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7bfb279b-6690-4186-95e7-8bb1e92d0fac")
+		(property "Reference" "Y2"
+			(at 384.81 68.5799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "X322516MLB4SI"
+			(at 384.81 71.1199 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Parts_Library:OSC_X322516MLB4SI"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Datasheet" "https://snapeda.s3.amazonaws.com/datasheets1149-1811141821_Yangxing-Tech-X322516MLB4SI_C13738%5B1%5D.pdf"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Description" "YSX321SL External dimensions: 3.2 x 2.5 x 0.8 mm.\r\nFrequency range: 11.0592MHz ~54MHz"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "DATASHEET_URL" "https://snapeda.s3.amazonaws.com/datasheets1149-1811141821_Yangxing-Tech-X322516MLB4SI_C13738%5B1%5D.pdf"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MANUFACTURER" "YXC"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MAXIMUM_PACKAGE_HEIGHT" "0.8 mm"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "MPN" "X322516MLB4SI"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "Package" "Package"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "SOURCE_URL" "https://www.snapeda.com/parts/X322516MLB4SI/YXC/view-part/"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(property "STANDARD" "Manufacturer Recommendations"
+			(at 381 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify bottom)
+			)
+		)
+		(pin "2"
+			(uuid "ed405125-186a-465d-b586-77a036bcc710")
+		)
+		(pin "3"
+			(uuid "616d3e92-21ba-40c5-991c-5f9a074ea5c6")
+		)
+		(pin "4"
+			(uuid "23aa92fb-1093-40ed-b825-42a966644390")
+		)
+		(pin "1"
+			(uuid "d19ae9ee-9d13-413c-9f9b-93f1ea33f4ef")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "Y2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:GND")
 		(at 184.15 73.66 0)
 		(unit 1)
@@ -8370,6 +9994,85 @@
 			(project "Clone Board"
 				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 360.68 74.93 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "93711365-4b58-4739-bcc5-7cbaa71f8fe4")
+		(property "Reference" "C18"
+			(at 360.68 79.502 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "12pF"
+			(at 360.68 82.042 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+			(at 364.49 73.9648 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 360.68 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 360.68 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "74aff15c-89ac-4608-98d1-8f8bd6114d96")
+		)
+		(pin "1"
+			(uuid "1aa5d059-665c-403e-8b4a-7fb83013eacd")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "C18")
 					(unit 1)
 				)
 			)
@@ -9550,6 +11253,162 @@
 			(project "Clone Board"
 				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
 					(reference "C4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 353.06 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ec8ff882-1a35-41b1-8062-8d9654ec7a5b")
+		(property "Reference" "#PWR020"
+			(at 353.06 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 353.06 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 353.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 353.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 353.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bf2d7b28-99d4-4c4f-b31d-ae260a568bff")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "#PWR020")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 372.11 71.12 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f87fba23-625e-4300-ad95-b81df48ccb8a")
+		(property "Reference" "#PWR021"
+			(at 372.11 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 372.11 76.2 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 372.11 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 372.11 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 372.11 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "608feffb-3212-46e1-b777-d1bf2eba0121")
+		)
+		(instances
+			(project "Clone Board"
+				(path "/608c23cf-bdad-4e4b-8ef0-65092182fac4"
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
